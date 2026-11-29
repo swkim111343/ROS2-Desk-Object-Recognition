@@ -53,7 +53,7 @@ flowchart TD
 
     B1 -->|"원본 영상<br/> 프레임"| B2
     B2 -->|"전처리 영상<br/> 프레임"| B3
-    B3 -->|"/camera/image_raw 영상 메시지<br/> (ROS2 Topic / DDS)"| B4
+    B3 -->|"/camera/image_raw 영상<br/> 메시지 (ROS2 Topic / DDS)"| B4
 
     B4 -->|"수신 영상<br/> 프레임"| B5
     B4 -->|"수신 영상<br/> 프레임"| B6
