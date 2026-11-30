@@ -63,7 +63,15 @@ MediaPipe Tasks HandLandmarker로 손의 21개 랜드마크를 검출한다. 검
 
 ### 3.5 Bounding Box 임시 유지
 손이 물체를 가려 YOLO 검출이 일시적으로 끊기는 상황에 대응하기 위해 마지막 검출 Bounding Box를 최대 2초 유지한다. 실제 검출이 재개되면 새 좌표로 갱신하며, 마지막 실제 검출 시각을 기준으로 유지 시간을 계산한다.
-https://github.com/user-attachments/assets/59c6c551-9ae9-47d9-b0f8-5c44eeb4375e
+
+
+
+
+
+
+https://github.com/user-attachments/assets/3a203c2d-35cd-4d51-8afc-41385ed1ce05
+
+
 
 
 ## 4. 테스트 및 측정 결과
