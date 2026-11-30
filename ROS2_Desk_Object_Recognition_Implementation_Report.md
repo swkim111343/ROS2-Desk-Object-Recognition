@@ -16,6 +16,7 @@
 | ③ MediaPipe Node | 손 추적 | 영상 구독, 손 랜드마크 및 검지 끝 좌표 발행 |
 | ④ Object Selection Node | 객체 선택 | YOLO 검출 결과와 검지 좌표를 결합하여 객체 선택 |
 | ⑤ Database Node | 데이터 저장 | 선택된 객체 정보를 SQLite에 저장 |
+
 현재는 ROS 2 노드 분리 전 단계로, OpenCV, YOLOv8n, MediaPipe를 하나의 Python 통합 프로그램에서 실행해 핵심 비전 기능을 구현하고 테스트했다.
 
 ## 2. 개발 환경 및 기술
