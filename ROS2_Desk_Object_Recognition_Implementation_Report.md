@@ -9,6 +9,13 @@
 
 카메라로 책상 위 물체를 인식하고, 사용자가 검지 손가락으로 특정 물체를 가리키면 해당 객체를 선택하는 시스템을 구현한다. 이후 ROS 2 노드와 DDS Topic으로 기능을 분리하고 선택된 객체 정보를 SQLite에 저장하는 것을 목표로 한다.
 
+| 노드 | 역할 | 주요 기능 |
+|---|---|---|
+| ① Camera Node | 영상 획득 | USB 카메라 영상 수집 및 발행 |
+| ② YOLO Node | 객체 인식 | 영상 구독, 객체 검출 및 Bounding Box 발행 |
+| ③ MediaPipe Node | 손 추적 | 영상 구독, 손 랜드마크 및 검지 끝 좌표 발행 |
+| ④ Object Selection Node | 객체 선택 | YOLO 검출 결과와 검지 좌표를 결합하여 객체 선택 |
+| ⑤ Database Node | 데이터 저장 | 선택된 객체 정보를 SQLite에 저장 |
 현재는 ROS 2 노드 분리 전 단계로, OpenCV, YOLOv8n, MediaPipe를 하나의 Python 통합 프로그램에서 실행해 핵심 비전 기능을 구현하고 테스트했다.
 
 ## 2. 개발 환경 및 기술
