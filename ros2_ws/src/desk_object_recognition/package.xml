@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<!-- 책상 위 객체 인식 ROS 2 Python 패키지 -->
+<package format="3">
+
+  <name>desk_object_recognition</name>
+  <version>0.0.0</version>
+
+  <!-- 패키지 설명 -->
+  <description>ROS 2 based desk object recognition system using YOLO and MediaPipe</description>
+
+  <!-- 패키지 관리자 정보 -->
+  <maintainer email="newswdddddd@gmail.com">seonwookim</maintainer>
+
+  <!-- 라이선스 -->
+  <license>Apache-2.0</license>
+
+  <!-- ROS 2 Python 노드 실행을 위한 의존성 -->
+  <depend>rclpy</depend>
+
+  <!-- 카메라 영상 메시지 -->
+  <depend>sensor_msgs</depend>
+
+  <!-- 검지 끝 좌표 등 기하학적 데이터 -->
+  <depend>geometry_msgs</depend>
+
+  <!-- ROS 2 표준 메시지 -->
+  <depend>std_msgs</depend>
+
+  <!-- ROS 2 Image 메시지와 OpenCV 영상 간 변환 -->
+  <depend>cv_bridge</depend>
+
+  <!-- 프로젝트에서 직접 정의한 사용자 정의 메시지 -->
+  <depend>desk_object_recognition_msgs</depend>
+
+  <!-- 코드 품질 및 테스트 관련 의존성 -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <!-- ROS 2 Python 패키지로 등록 -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+
+</package>

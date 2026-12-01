@@ -67,5 +67,21 @@ vcpkg_installed/
 Testing/
 .cache/
 
-# YOLO model weights
-*.pt
+# ROS 2 workspace build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite database
+database/
+*.db
+*.db-journal
+
+# Keep YOLO model weights
+!yolov8n.pt
