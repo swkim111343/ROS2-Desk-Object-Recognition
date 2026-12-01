@@ -997,6 +997,10 @@ visualization_node
 ros2 launch desk_object_recognition desk_object_recognition.launch.py
 ```
 
+## 프로젝트 시연 영상
+
+[ROS2 프로젝트 시연 영상](recordings/ros2_demo_20261201.mp4)
+
 ## 6.5 Python 가상환경 및 ROS 2 환경 설정
 
 현재 프로젝트는 ROS 2 Jazzy와 별도의 Python 가상환경을 함께 사용한다.
