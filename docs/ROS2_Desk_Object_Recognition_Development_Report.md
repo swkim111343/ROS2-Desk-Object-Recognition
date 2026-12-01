@@ -387,6 +387,7 @@ MediaPipe Hands는 한 손에 대해 총 21개의 랜드마크를 제공한다.
 | landmarks_x | 21개 랜드마크의 X 좌표 |
 | landmarks_y | 21개 랜드마크의 Y 좌표 |
 | landmarks_z | 21개 랜드마크의 Z 좌표 |
+
 실제 저장 형태
 ```
 landmarks_x = [
