@@ -421,9 +421,9 @@ MediaPipe Node에서 검출한 손 정보를 배열에 담아 `/mediapipe/hand_l
 
 주요 의존성은 다음과 같다.
 
-- `rosidl_default_generators`
+- `rosidl_default_generators`:.msg 파일(단순한 텍스트파일)을 ROS 2에서 사용할 수 있는 메시지 자료형으로 변환해 주는 역할
 - `std_msgs`
-- `rosidl_default_runtime`
+- `rosidl_default_runtime`  생성된 메시지를 실행 환경에서 사용하는 역할
 
 `CMakeLists.txt`에서 `rosidl_generate_interfaces()`를 이용하여 메시지 파일을 등록하였다.
 
