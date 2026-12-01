@@ -319,6 +319,28 @@ bool is_stale
 std_msgs/Header header
 ObjectDetection[] detections
 ```
+```
+ObjectDetectionArray
+│
+├── header
+│
+└── detections[]
+     │
+     ├── ObjectDetection[0]
+     │    ├── name: cup
+     │    ├── confidence: 0.92
+     │    └── bbox: (100, 50, 200, 180)
+     │
+     ├── ObjectDetection[1]
+     │    ├── name: cell phone
+     │    ├── confidence: 0.88
+     │    └── bbox: (250, 80, 310, 160)
+     │
+     └── ObjectDetection[2]
+          ├── name: mouse
+          ├── confidence: 0.95
+          └── bbox: (350, 150, 430, 220)
+```
 
 YOLO Node에서 검출된 객체들을 하나의 배열에 담아 `/yolo/detections` 토픽으로 발행한다.
 
@@ -366,6 +388,22 @@ MediaPipe Hands는 한 손에 대해 총 21개의 랜드마크를 제공한다.
 | landmarks_y | 21개 랜드마크의 Y 좌표 |
 | landmarks_z | 21개 랜드마크의 Z 좌표 |
 
+실제 저장 형태
+```
+landmarks_x = [
+    0.52,  # 0번
+    0.48,  # 1번
+    0.45,  # 2번
+    0.42,  # 3번
+    0.39,  # 4번
+    0.50,  # 5번
+    0.47,  # 6번
+    0.44,  # 7번
+    0.41,  # 8번
+    # ...
+    0.35   # 20번
+]
+```
 ## 4.7 HandLandmarkArray.msg
 
 한 프레임에서 검출된 손의 랜드마크 정보를 배열 형태로 전달한다.
@@ -383,11 +421,23 @@ MediaPipe Node에서 검출한 손 정보를 배열에 담아 `/mediapipe/hand_l
 
 주요 의존성은 다음과 같다.
 
-- `rosidl_default_generators`
+- `rosidl_default_generators`:.msg 파일(단순한 텍스트파일)을 ROS 2에서 사용할 수 있는 메시지 자료형으로 변환해 주는 역할
 - `std_msgs`
-- `rosidl_default_runtime`
+- `rosidl_default_runtime`  생성된 메시지를 실행 환경에서 사용하는 역할
 
 `CMakeLists.txt`에서 `rosidl_generate_interfaces()`를 이용하여 메시지 파일을 등록하였다.
+```
+rosidl_generate_interfaces(
+  ${PROJECT_NAME}
+  "msg/ObjectDetection.msg"
+  "msg/ObjectDetectionArray.msg"
+  "msg/SelectedObject.msg"
+  "msg/HandLandmark.msg"
+  "msg/HandLandmarkArray.msg"
+  DEPENDENCIES std_msgs
+)
+```
+이 함수는 커스텀 작성한 메시지 파일들을 ROS 2 메시지 자료형으로 생성하도록 등록하는 역할을 함
 
 메시지 파일을 추가한 이후에는 다음 명령어로 빌드하였다.
 
@@ -946,6 +996,10 @@ visualization_node
 ```bash
 ros2 launch desk_object_recognition desk_object_recognition.launch.py
 ```
+
+## 프로젝트 시연 영상
+
+[ROS2 프로젝트 시연 영상](recordings/ros2_demo_20261201.mp4)
 
 ## 6.5 Python 가상환경 및 ROS 2 환경 설정
 
