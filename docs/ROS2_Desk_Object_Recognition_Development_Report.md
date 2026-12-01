@@ -319,7 +319,26 @@ bool is_stale
 std_msgs/Header header
 ObjectDetection[] detections
 ```
-
+ObjectDetectionArray
+│
+├── header
+│
+└── detections[]
+     │
+     ├── ObjectDetection[0]
+     │    ├── name: cup
+     │    ├── confidence: 0.92
+     │    └── bbox: (100, 50, 200, 180)
+     │
+     ├── ObjectDetection[1]
+     │    ├── name: cell phone
+     │    ├── confidence: 0.88
+     │    └── bbox: (250, 80, 310, 160)
+     │
+     └── ObjectDetection[2]
+          ├── name: mouse
+          ├── confidence: 0.95
+          └── bbox: (350, 150, 430, 220)
 YOLO Node에서 검출된 객체들을 하나의 배열에 담아 `/yolo/detections` 토픽으로 발행한다.
 
 `header`에는 메시지의 시간 및 프레임 관련 정보를 저장하고, `detections`에는 개별 객체 정보가 저장된다.
