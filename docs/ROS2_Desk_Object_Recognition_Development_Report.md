@@ -426,6 +426,18 @@ MediaPipe Node에서 검출한 손 정보를 배열에 담아 `/mediapipe/hand_l
 - `rosidl_default_runtime`  생성된 메시지를 실행 환경에서 사용하는 역할
 
 `CMakeLists.txt`에서 `rosidl_generate_interfaces()`를 이용하여 메시지 파일을 등록하였다.
+```
+rosidl_generate_interfaces(
+  ${PROJECT_NAME}
+  "msg/ObjectDetection.msg"
+  "msg/ObjectDetectionArray.msg"
+  "msg/SelectedObject.msg"
+  "msg/HandLandmark.msg"
+  "msg/HandLandmarkArray.msg"
+  DEPENDENCIES std_msgs
+)
+```
+이 함수는 커스텀 작성한 메시지 파일들을 ROS 2 메시지 자료형으로 생성하도록 등록하는 역할을 함
 
 메시지 파일을 추가한 이후에는 다음 명령어로 빌드하였다.
 
