@@ -85,3 +85,7 @@ database/
 
 # Keep YOLO model weights
 !yolov8n.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
