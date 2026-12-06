@@ -6,7 +6,7 @@ import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import CompressedImage
 
 from desk_object_recognition_msgs.msg import (
     ObjectDetectionArray,
@@ -41,7 +41,7 @@ class VisualizationNode(Node):
         self.fps = 0.0
 
         self.create_subscription(
-            Image,
+            CompressedImage,
             '/camera/image',
             self.image_callback,
             qos_profile_sensor_data
@@ -79,14 +79,20 @@ class VisualizationNode(Node):
 
     def image_callback(self, msg):
 
-        self.frame = np.frombuffer(
-            msg.data,
-            dtype=np.uint8
-        ).reshape(
-            msg.height,
-            msg.width,
-            3
-        ).copy()
+        # JPEG 압축 데이터를 OpenCV 이미지로 디코딩
+        self.frame = cv2.imdecode(
+            np.frombuffer(
+                msg.data,
+                dtype=np.uint8
+            ),
+            cv2.IMREAD_COLOR
+        )
+
+        if self.frame is None:
+            self.get_logger().warning(
+                'JPEG 이미지 디코딩 실패'
+            )
+            return
 
         now = time.monotonic()
 

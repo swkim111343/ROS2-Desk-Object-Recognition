@@ -1,0 +1,1937 @@
+Linux 6.18.58.1-microsoft-standard-WSL2 (BOOK-63DOMCST4B) 	12/06/2026 	_x86_64_	(16 CPU)
+
+09:03:05 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:06 PM  1000     10675    1.00    1.00    0.00    0.00    2.00    12  camera_node
+09:03:06 PM  1000     10676  220.00    2.00    0.00    0.00  222.00     0  yolo_node
+09:03:06 PM  1000     10677   26.00    0.00    0.00    0.00   26.00    14  mediapipe_node
+09:03:06 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     4  object_selectio
+09:03:06 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     0  database_node
+09:03:06 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     6  visualization_n
+
+09:03:05 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:06 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:06 PM  1000     10676   4148.00      0.00 7984532  833336  21.63  yolo_node
+09:03:06 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:06 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:06 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:06 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:06 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:07 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:07 PM  1000     10676  245.00    5.00    0.00    0.00  250.00     0  yolo_node
+09:03:07 PM  1000     10677   26.00    1.00    0.00    0.00   27.00    14  mediapipe_node
+09:03:07 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     4  object_selectio
+09:03:07 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:07 PM  1000     10680   12.00    2.00    0.00    0.00   14.00     3  visualization_n
+
+09:03:06 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:07 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:07 PM  1000     10676   2066.00      0.00 7980256  829164  21.52  yolo_node
+09:03:07 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:07 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:07 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:07 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:07 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:08 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:08 PM  1000     10676  219.00    0.00    0.00    0.00  219.00    14  yolo_node
+09:03:08 PM  1000     10677   27.00    0.00    0.00    0.00   27.00     4  mediapipe_node
+09:03:08 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    14  object_selectio
+09:03:08 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:08 PM  1000     10680   10.00    2.00    0.00    0.00   12.00     8  visualization_n
+
+09:03:07 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:08 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:08 PM  1000     10676   5262.00      0.00 7980256  829236  21.53  yolo_node
+09:03:08 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:08 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:08 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:08 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:08 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:09 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:09 PM  1000     10676  208.00    3.00    0.00    0.00  211.00    14  yolo_node
+09:03:09 PM  1000     10677   27.00    1.00    0.00    0.00   28.00     4  mediapipe_node
+09:03:09 PM  1000     10678    2.00    1.00    0.00    0.00    3.00    14  object_selectio
+09:03:09 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:09 PM  1000     10680   10.00    0.00    0.00    0.00   10.00     7  visualization_n
+
+09:03:08 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:09 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:09 PM  1000     10676   5177.00      0.00 7980256  829040  21.52  yolo_node
+09:03:09 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:09 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:09 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:09 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:09 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:10 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:10 PM  1000     10676  150.00    0.00    0.00    0.00  150.00    14  yolo_node
+09:03:10 PM  1000     10677   17.00    0.00    0.00    0.00   17.00     4  mediapipe_node
+09:03:10 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:10 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:10 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     7  visualization_n
+
+09:03:09 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:10 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:10 PM  1000     10676   4224.00      0.00 7980256  829156  21.52  yolo_node
+09:03:10 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:10 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:10 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:10 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:10 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:11 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:11 PM  1000     10676  207.00    2.00    0.00    0.00  209.00    14  yolo_node
+09:03:11 PM  1000     10677   22.00    1.00    0.00    0.00   23.00     4  mediapipe_node
+09:03:11 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:11 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:11 PM  1000     10680    9.00    1.00    0.00    0.00   10.00     7  visualization_n
+
+09:03:10 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:11 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:11 PM  1000     10676   4301.00      0.00 7980256  829100  21.52  yolo_node
+09:03:11 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:11 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:11 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:11 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:11 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:12 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:12 PM  1000     10676  131.00    2.00    0.00    0.00  133.00    14  yolo_node
+09:03:12 PM  1000     10677   14.00    1.00    0.00    0.00   15.00     4  mediapipe_node
+09:03:12 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:12 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:12 PM  1000     10680    5.00    1.00    0.00    0.00    6.00     7  visualization_n
+
+09:03:11 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:12 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:12 PM  1000     10676   4065.00      0.00 7980256  829100  21.52  yolo_node
+09:03:12 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:12 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:12 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:12 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:12 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:13 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:13 PM  1000     10676  153.00    0.00    0.00    0.00  153.00    14  yolo_node
+09:03:13 PM  1000     10677   16.00    1.00    0.00    0.00   17.00     4  mediapipe_node
+09:03:13 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:13 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:13 PM  1000     10680    8.00    0.00    0.00    0.00    8.00     7  visualization_n
+
+09:03:12 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:13 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:13 PM  1000     10676   5273.00      0.00 7980256  829040  21.52  yolo_node
+09:03:13 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:13 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:13 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:13 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:13 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:14 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:14 PM  1000     10676  242.00    1.00    0.00    0.00  243.00    14  yolo_node
+09:03:14 PM  1000     10677   28.00    1.00    0.00    0.00   29.00    14  mediapipe_node
+09:03:14 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     3  object_selectio
+09:03:14 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:14 PM  1000     10680   11.00    1.00    0.00    0.00   12.00     7  visualization_n
+
+09:03:13 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:14 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:14 PM  1000     10676   5081.00      0.00 7980256  829092  21.52  yolo_node
+09:03:14 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:14 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:14 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:14 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:14 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:15 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:15 PM  1000     10676  188.00    0.00    0.00    0.00  188.00    14  yolo_node
+09:03:15 PM  1000     10677   23.00    0.00    0.00    0.00   23.00     4  mediapipe_node
+09:03:15 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:15 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:15 PM  1000     10680    8.00    1.00    0.00    0.00    9.00     7  visualization_n
+
+09:03:14 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:15 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:15 PM  1000     10676   5141.00      0.00 7980256  829172  21.52  yolo_node
+09:03:15 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:15 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:15 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:15 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:15 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:16 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:16 PM  1000     10676  204.00    4.00    0.00    0.00  208.00    15  yolo_node
+09:03:16 PM  1000     10677   22.00    0.00    0.00    0.00   22.00     4  mediapipe_node
+09:03:16 PM  1000     10678    1.00    1.00    0.00    0.00    2.00    14  object_selectio
+09:03:16 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:16 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     7  visualization_n
+
+09:03:15 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:16 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:16 PM  1000     10676   5337.00      0.00 7980256  829092  21.52  yolo_node
+09:03:16 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:16 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:16 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:16 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:16 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:17 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:17 PM  1000     10676  172.00    1.00    0.00    0.00  173.00    15  yolo_node
+09:03:17 PM  1000     10677   20.00    0.00    0.00    0.00   20.00     4  mediapipe_node
+09:03:17 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     8  object_selectio
+09:03:17 PM  1000     10679    0.00    1.00    0.00    0.00    1.00     0  database_node
+09:03:17 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     7  visualization_n
+
+09:03:16 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:17 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:17 PM  1000     10676   5218.00      0.00 7980256  829124  21.52  yolo_node
+09:03:17 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:17 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:17 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:17 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:17 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:18 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:18 PM  1000     10676  219.00    3.00    0.00    0.00  222.00    15  yolo_node
+09:03:18 PM  1000     10677   28.00    1.00    0.00    0.00   29.00     4  mediapipe_node
+09:03:18 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     0  object_selectio
+09:03:18 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     0  database_node
+09:03:18 PM  1000     10680    9.00    3.00    0.00    0.00   12.00     7  visualization_n
+
+09:03:17 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:18 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:18 PM  1000     10676   4249.00      0.00 7980256  829064  21.52  yolo_node
+09:03:18 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:18 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:18 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:18 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:18 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:19 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:19 PM  1000     10676  248.00    6.00    0.00    0.00  254.00    15  yolo_node
+09:03:19 PM  1000     10677   27.00    1.00    0.00    0.00   28.00     4  mediapipe_node
+09:03:19 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     8  object_selectio
+09:03:19 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:19 PM  1000     10680   11.00    1.00    0.00    0.00   12.00     7  visualization_n
+
+09:03:18 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:19 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:19 PM  1000     10676   5261.00      0.00 7980256  829096  21.52  yolo_node
+09:03:19 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:19 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:19 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:19 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:19 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:20 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:20 PM  1000     10676  185.00    2.00    0.00    0.00  187.00    15  yolo_node
+09:03:20 PM  1000     10677   22.00    0.00    0.00    0.00   22.00     4  mediapipe_node
+09:03:20 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     0  object_selectio
+09:03:20 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:20 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     7  visualization_n
+
+09:03:19 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:20 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:20 PM  1000     10676   4416.00      0.00 7980256  829104  21.52  yolo_node
+09:03:20 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:20 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:20 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:20 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:20 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:21 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:21 PM  1000     10676  201.00    4.00    0.00    0.00  205.00    14  yolo_node
+09:03:21 PM  1000     10677   24.00    2.00    0.00    0.00   26.00     7  mediapipe_node
+09:03:21 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     8  object_selectio
+09:03:21 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:21 PM  1000     10680    9.00    1.00    0.00    0.00   10.00    10  visualization_n
+
+09:03:20 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:21 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:21 PM  1000     10676   4111.00      0.00 7980256  828964  21.52  yolo_node
+09:03:21 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:21 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:21 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:21 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:21 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:22 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:22 PM  1000     10676  182.00    2.00    0.00    0.00  184.00    14  yolo_node
+09:03:22 PM  1000     10677   19.00    0.00    0.00    0.00   19.00     7  mediapipe_node
+09:03:22 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     0  object_selectio
+09:03:22 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     0  database_node
+09:03:22 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    10  visualization_n
+
+09:03:21 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:22 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:22 PM  1000     10676   5186.00      0.00 7984532  833100  21.63  yolo_node
+09:03:22 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:22 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:22 PM  1000     10679      1.00      0.00  879108   71740   1.86  database_node
+09:03:22 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:22 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:23 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:23 PM  1000     10676  226.00    0.00    0.00    0.00  226.00    14  yolo_node
+09:03:23 PM  1000     10677   31.00    1.00    0.00    0.00   32.00     7  mediapipe_node
+09:03:23 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     8  object_selectio
+09:03:23 PM  1000     10679    1.00    2.00    0.00    0.00    3.00     6  database_node
+09:03:23 PM  1000     10680   10.00    2.00    0.00    0.00   12.00    15  visualization_n
+
+09:03:22 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:23 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:23 PM  1000     10676   2226.00      0.00 7984836  833416  21.64  yolo_node
+09:03:23 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:23 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:23 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:23 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:23 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:24 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:24 PM  1000     10676  193.00    4.00    0.00    0.00  197.00    15  yolo_node
+09:03:24 PM  1000     10677   22.00    0.00    0.00    0.00   22.00    14  mediapipe_node
+09:03:24 PM  1000     10678    1.00    1.00    0.00    0.00    2.00     8  object_selectio
+09:03:24 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:24 PM  1000     10680   12.00    1.00    0.00    0.00   13.00    10  visualization_n
+
+09:03:23 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:24 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:24 PM  1000     10676   4941.00      0.00 7980256  829036  21.52  yolo_node
+09:03:24 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:24 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:24 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:24 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:24 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:25 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:25 PM  1000     10676  187.00    1.00    0.00    0.00  188.00     4  yolo_node
+09:03:25 PM  1000     10677   19.00    1.00    0.00    0.00   20.00    15  mediapipe_node
+09:03:25 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    14  object_selectio
+09:03:25 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:25 PM  1000     10680    9.00    1.00    0.00    0.00   10.00     4  visualization_n
+
+09:03:24 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:25 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:25 PM  1000     10676   4224.00      0.00 7980256  829204  21.53  yolo_node
+09:03:25 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:25 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:25 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:25 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:25 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:26 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:26 PM  1000     10676  225.00    9.00    0.00    0.00  234.00    14  yolo_node
+09:03:26 PM  1000     10677   26.00    2.00    0.00    0.00   28.00    15  mediapipe_node
+09:03:26 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:26 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:26 PM  1000     10680   11.00    1.00    0.00    0.00   12.00     4  visualization_n
+
+09:03:25 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:26 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:26 PM  1000     10676   5199.00      0.00 7980256  829200  21.53  yolo_node
+09:03:26 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:26 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:26 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:26 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:26 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:27 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:27 PM  1000     10676  207.00    1.00    0.00    0.00  208.00     4  yolo_node
+09:03:27 PM  1000     10677   28.00    1.00    0.00    0.00   29.00    15  mediapipe_node
+09:03:27 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     2  object_selectio
+09:03:27 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:27 PM  1000     10680   11.00    0.00    0.00    0.00   11.00    10  visualization_n
+
+09:03:26 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:27 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:27 PM  1000     10676   4224.00      0.00 7980256  829064  21.52  yolo_node
+09:03:27 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:27 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:27 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:27 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:27 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:28 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:28 PM  1000     10676  188.00    0.00    0.00    0.00  188.00    14  yolo_node
+09:03:28 PM  1000     10677   22.00    0.00    0.00    0.00   22.00    15  mediapipe_node
+09:03:28 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:28 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:28 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     4  visualization_n
+
+09:03:27 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:28 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:28 PM  1000     10676   5185.00      0.00 7980256  829276  21.53  yolo_node
+09:03:28 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:28 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:28 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:28 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:28 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:29 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:29 PM  1000     10676  224.00    1.00    0.00    0.00  225.00     4  yolo_node
+09:03:29 PM  1000     10677   27.00    1.00    0.00    0.00   28.00    15  mediapipe_node
+09:03:29 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     3  object_selectio
+09:03:29 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:29 PM  1000     10680   11.00    1.00    0.00    0.00   12.00    14  visualization_n
+
+09:03:28 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:29 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:29 PM  1000     10676   4305.00      0.00 7980256  829180  21.53  yolo_node
+09:03:29 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:29 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:29 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:29 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:29 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:30 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:30 PM  1000     10676  184.00    1.00    0.00    0.00  185.00     4  yolo_node
+09:03:30 PM  1000     10677   21.00    1.00    0.00    0.00   22.00    14  mediapipe_node
+09:03:30 PM  1000     10678    2.00    1.00    0.00    0.00    3.00     3  object_selectio
+09:03:30 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:30 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    15  visualization_n
+
+09:03:29 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:30 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:30 PM  1000     10676   4120.00      0.00 7980256  829120  21.52  yolo_node
+09:03:30 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:30 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:30 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:30 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:30 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:31 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:31 PM  1000     10676  129.00    1.00    0.00    0.00  130.00    14  yolo_node
+09:03:31 PM  1000     10677   17.00    0.00    0.00    0.00   17.00    15  mediapipe_node
+09:03:31 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     3  object_selectio
+09:03:31 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:31 PM  1000     10680    8.00    1.00    0.00    0.00    9.00     4  visualization_n
+
+09:03:30 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:31 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:31 PM  1000     10676   5261.00      0.00 7980256  829228  21.53  yolo_node
+09:03:31 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:31 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:31 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:31 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:31 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:32 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:32 PM  1000     10676  244.00    2.00    0.00    0.00  246.00     4  yolo_node
+09:03:32 PM  1000     10677   30.00    2.00    0.00    0.00   32.00    15  mediapipe_node
+09:03:32 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    14  object_selectio
+09:03:32 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:32 PM  1000     10680   10.00    3.00    0.00    0.00   13.00     3  visualization_n
+
+09:03:31 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:32 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:32 PM  1000     10676   3187.00      0.00 7980256  829072  21.52  yolo_node
+09:03:32 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:32 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:32 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:32 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:32 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:33 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:33 PM  1000     10676  233.00    3.00    0.00    0.00  236.00     4  yolo_node
+09:03:33 PM  1000     10677   26.00    0.00    0.00    0.00   26.00     0  mediapipe_node
+09:03:33 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:33 PM  1000     10679    0.00    1.00    0.00    0.00    1.00     6  database_node
+09:03:33 PM  1000     10680    9.00    0.00    0.00    0.00    9.00     5  visualization_n
+
+09:03:32 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:33 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:33 PM  1000     10676   5081.00      0.00 7980256  829312  21.53  yolo_node
+09:03:33 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:33 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:33 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:33 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:33 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:34 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:34 PM  1000     10676  166.00    3.00    0.00    0.00  169.00     4  yolo_node
+09:03:34 PM  1000     10677   22.00    0.00    0.00    0.00   22.00     0  mediapipe_node
+09:03:34 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:34 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:03:34 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     5  visualization_n
+
+09:03:33 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:34 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:34 PM  1000     10676   4180.00      0.00 7980256  829024  21.52  yolo_node
+09:03:34 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:34 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:34 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:34 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:34 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:35 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:35 PM  1000     10676  248.00    1.00    0.00    0.00  249.00     4  yolo_node
+09:03:35 PM  1000     10677   32.00    1.00    0.00    0.00   33.00     0  mediapipe_node
+09:03:35 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:35 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:35 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     5  visualization_n
+
+09:03:34 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:35 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:35 PM  1000     10676   5185.00      0.00 7980256  829192  21.53  yolo_node
+09:03:35 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:35 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:35 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:35 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:35 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:36 PM  1000     10675    0.00    0.00    0.00    0.00    0.00    12  camera_node
+09:03:36 PM  1000     10676   38.00    2.00    0.00    0.00   40.00     4  yolo_node
+09:03:36 PM  1000     10677    2.00    0.00    0.00    0.00    2.00     0  mediapipe_node
+09:03:36 PM  1000     10678    0.00    0.00    0.00    0.00    0.00    15  object_selectio
+09:03:36 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:36 PM  1000     10680    8.00    1.00    0.00    0.00    9.00     8  visualization_n
+
+09:03:35 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:36 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:36 PM  1000     10676    933.00      0.00 7980256  829208  21.53  yolo_node
+09:03:36 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:36 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:36 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:36 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:36 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:37 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:37 PM  1000     10676  111.00    3.00    0.00    0.00  114.00     4  yolo_node
+09:03:37 PM  1000     10677    8.00    0.00    0.00    0.00    8.00     0  mediapipe_node
+09:03:37 PM  1000     10678    0.00    1.00    0.00    0.00    1.00    15  object_selectio
+09:03:37 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:37 PM  1000     10680    8.00    2.00    0.00    0.00   10.00     6  visualization_n
+
+09:03:36 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:37 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:37 PM  1000     10676   2951.00      0.00 7980256  829180  21.53  yolo_node
+09:03:37 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:37 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:37 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:37 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:37 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:38 PM  1000     10675    0.00    0.00    0.00    0.00    0.00    12  camera_node
+09:03:38 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     4  yolo_node
+09:03:38 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     0  mediapipe_node
+09:03:38 PM  1000     10678    0.00    0.00    0.00    0.00    0.00    15  object_selectio
+09:03:38 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:38 PM  1000     10680    7.00    1.00    0.00    0.00    8.00     6  visualization_n
+
+09:03:37 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:38 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:38 PM  1000     10676      0.00      0.00 7980256  829180  21.53  yolo_node
+09:03:38 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:38 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:38 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:38 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:38 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:39 PM  1000     10675    1.00    1.00    0.00    0.00    2.00    12  camera_node
+09:03:39 PM  1000     10676  312.00    1.00    0.00    0.00  313.00     4  yolo_node
+09:03:39 PM  1000     10677   22.00    1.00    0.00    0.00   23.00     0  mediapipe_node
+09:03:39 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:39 PM  1000     10679    0.00    1.00    0.00    0.00    1.00     6  database_node
+09:03:39 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     5  visualization_n
+
+09:03:38 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:39 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:39 PM  1000     10676   5143.00      0.00 7984532  833068  21.63  yolo_node
+09:03:39 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:39 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:39 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:39 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:39 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:40 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:40 PM  1000     10676  229.00    2.00    0.00    0.00  231.00     4  yolo_node
+09:03:40 PM  1000     10677   20.00    1.00    0.00    0.00   21.00    15  mediapipe_node
+09:03:40 PM  1000     10678    2.00    1.00    0.00    0.00    3.00     3  object_selectio
+09:03:40 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:40 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     5  visualization_n
+
+09:03:39 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:40 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:40 PM  1000     10676   3191.00      0.00 7980256  829080  21.52  yolo_node
+09:03:40 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:40 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:40 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:40 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:40 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:41 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:41 PM  1000     10676  174.00    1.00    0.00    0.00  175.00     6  yolo_node
+09:03:41 PM  1000     10677   11.00    1.00    0.00    0.00   12.00     0  mediapipe_node
+09:03:41 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     3  object_selectio
+09:03:41 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:41 PM  1000     10680    8.00    1.00    0.00    0.00    9.00     9  visualization_n
+
+09:03:40 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:41 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:41 PM  1000     10676   3187.00      0.00 7984532  833236  21.63  yolo_node
+09:03:41 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:41 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:41 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:41 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:41 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:42 PM  1000     10675    1.00    0.00    0.00    0.00    1.00    12  camera_node
+09:03:42 PM  1000     10676  110.00    2.00    0.00    0.00  112.00     4  yolo_node
+09:03:42 PM  1000     10677    9.00    1.00    0.00    0.00   10.00     0  mediapipe_node
+09:03:42 PM  1000     10678    0.00    0.00    0.00    0.00    0.00    15  object_selectio
+09:03:42 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:42 PM  1000     10680    7.00    2.00    0.00    0.00    9.00     9  visualization_n
+
+09:03:41 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:42 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:42 PM  1000     10676   1970.00      0.00 7984116  832908  21.62  yolo_node
+09:03:42 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:42 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:42 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:42 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:42 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:43 PM  1000     10675    0.99    0.00    0.00    0.00    0.99    12  camera_node
+09:03:43 PM  1000     10676  112.87    0.99    0.00    0.00  113.86     4  yolo_node
+09:03:43 PM  1000     10677    7.92    0.00    0.00    0.00    7.92     0  mediapipe_node
+09:03:43 PM  1000     10678    0.99    0.00    0.00    0.00    0.99     5  object_selectio
+09:03:43 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:43 PM  1000     10680    6.93    0.99    0.00    0.00    7.92     9  visualization_n
+
+09:03:42 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:43 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:43 PM  1000     10676   3218.81      0.00 7980256  829188  21.53  yolo_node
+09:03:43 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:43 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:43 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:43 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:43 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:44 PM  1000     10675    0.00    0.00    0.00    0.00    0.00    12  camera_node
+09:03:44 PM  1000     10676  164.65    1.01    0.00    0.00  165.66     4  yolo_node
+09:03:44 PM  1000     10677   17.17    0.00    0.00    0.00   17.17     0  mediapipe_node
+09:03:44 PM  1000     10678    1.01    0.00    0.00    0.00    1.01    15  object_selectio
+09:03:44 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:44 PM  1000     10680    6.06    1.01    0.00    0.00    7.07     9  visualization_n
+
+09:03:43 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:44 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:44 PM  1000     10676   5022.22      0.00 7984096  832788  21.62  yolo_node
+09:03:44 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:44 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:44 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:44 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:44 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:45 PM  1000     10675    2.00    0.00    0.00    0.00    2.00    12  camera_node
+09:03:45 PM  1000     10676  231.00    1.00    0.00    0.00  232.00     4  yolo_node
+09:03:45 PM  1000     10677   19.00    1.00    0.00    0.00   20.00     5  mediapipe_node
+09:03:45 PM  1000     10678    2.00    1.00    0.00    0.00    3.00    15  object_selectio
+09:03:45 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:45 PM  1000     10680   12.00    0.00    0.00    0.00   12.00     9  visualization_n
+
+09:03:44 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:45 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:45 PM  1000     10676   5262.00      0.00 7984096  832804  21.62  yolo_node
+09:03:45 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:45 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:45 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:45 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:45 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:46 PM  1000     10675    1.98    0.00    0.00    0.00    1.98     8  camera_node
+09:03:46 PM  1000     10676  206.93    0.99    0.00    0.00  207.92     4  yolo_node
+09:03:46 PM  1000     10677   10.89    0.99    0.00    0.00   11.88     0  mediapipe_node
+09:03:46 PM  1000     10678    0.99    0.00    0.00    0.00    0.99    15  object_selectio
+09:03:46 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:46 PM  1000     10680    8.91    1.98    0.00    0.00   10.89     9  visualization_n
+
+09:03:45 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:46 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:46 PM  1000     10676   4369.31      0.00 7980256  829200  21.53  yolo_node
+09:03:46 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:46 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:46 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:46 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:46 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:47 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:47 PM  1000     10676  101.00    0.00    0.00    0.00  101.00     4  yolo_node
+09:03:47 PM  1000     10677    8.00    0.00    0.00    0.00    8.00     0  mediapipe_node
+09:03:47 PM  1000     10678    0.00    0.00    0.00    0.00    0.00    15  object_selectio
+09:03:47 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:47 PM  1000     10680    7.00    1.00    0.00    0.00    8.00    12  visualization_n
+
+09:03:46 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:47 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:47 PM  1000     10676   2226.00      0.00 7984836  833700  21.64  yolo_node
+09:03:47 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:47 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:47 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:47 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:47 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:48 PM  1000     10675    1.00    1.00    0.00    0.00    2.00     8  camera_node
+09:03:48 PM  1000     10676  247.00    3.00    0.00    0.00  250.00     4  yolo_node
+09:03:48 PM  1000     10677   13.00    1.00    0.00    0.00   14.00     0  mediapipe_node
+09:03:48 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:48 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:48 PM  1000     10680   10.00    2.00    0.00    0.00   12.00    12  visualization_n
+
+09:03:47 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:48 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:48 PM  1000     10676   4185.00      0.00 7984532  833324  21.63  yolo_node
+09:03:48 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:48 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:48 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:48 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:48 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:49 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:49 PM  1000     10676  264.00    4.00    0.00    0.00  268.00     4  yolo_node
+09:03:49 PM  1000     10677   15.00    2.00    0.00    0.00   17.00     5  mediapipe_node
+09:03:49 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:49 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:49 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     9  visualization_n
+
+09:03:48 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:49 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:49 PM  1000     10676   4376.00      0.00 7980256  829348  21.53  yolo_node
+09:03:49 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:49 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:49 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:49 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:49 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:50 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:50 PM  1000     10676  153.00    0.00    0.00    0.00  153.00     5  yolo_node
+09:03:50 PM  1000     10677   13.00    0.00    0.00    0.00   13.00     0  mediapipe_node
+09:03:50 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:50 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:50 PM  1000     10680    8.00    1.00    0.00    1.00    9.00     9  visualization_n
+
+09:03:49 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:50 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:50 PM  1000     10676   1117.00      0.00 7984836  833572  21.64  yolo_node
+09:03:50 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:50 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:50 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:50 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:50 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:51 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:51 PM  1000     10676  198.00    2.00    0.00    0.00  200.00     5  yolo_node
+09:03:51 PM  1000     10677   13.00    0.00    0.00    0.00   13.00     0  mediapipe_node
+09:03:51 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     4  object_selectio
+09:03:51 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:03:51 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    15  visualization_n
+
+09:03:50 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:51 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:51 PM  1000     10676   5101.00      0.00 7980256  829212  21.53  yolo_node
+09:03:51 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:51 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:51 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:51 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:51 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:52 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:52 PM  1000     10676  138.00    1.00    0.00    0.00  139.00    10  yolo_node
+09:03:52 PM  1000     10677   10.00    1.00    0.00    0.00   11.00     2  mediapipe_node
+09:03:52 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:52 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:52 PM  1000     10680    7.00    1.00    0.00    0.00    8.00     5  visualization_n
+
+09:03:51 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:52 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:52 PM  1000     10676   4261.00      0.00 7984532  833472  21.64  yolo_node
+09:03:52 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:52 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:52 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:52 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:52 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:53 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:53 PM  1000     10676  213.00    2.00    0.00    0.00  215.00    12  yolo_node
+09:03:53 PM  1000     10677   13.00    0.00    0.00    0.00   13.00     2  mediapipe_node
+09:03:53 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:53 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:53 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     5  visualization_n
+
+09:03:52 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:53 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:53 PM  1000     10676   4300.00      0.00 7980256  829448  21.53  yolo_node
+09:03:53 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:53 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:53 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:53 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:53 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:54 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:54 PM  1000     10676  170.00    1.00    0.00    0.00  171.00    12  yolo_node
+09:03:54 PM  1000     10677   11.00    0.00    0.00    0.00   11.00     2  mediapipe_node
+09:03:54 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    15  object_selectio
+09:03:54 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:54 PM  1000     10680    6.00    1.00    0.00    0.00    7.00     4  visualization_n
+
+09:03:53 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:54 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:54 PM  1000     10676   4173.00      0.00 7984836  833580  21.64  yolo_node
+09:03:54 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:54 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:54 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:54 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:54 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:55 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:55 PM  1000     10676  149.00    0.00    0.00    0.00  149.00    12  yolo_node
+09:03:55 PM  1000     10677   12.00    1.00    0.00    0.00   13.00     2  mediapipe_node
+09:03:55 PM  1000     10678    2.00    0.00    0.00    0.00    2.00    15  object_selectio
+09:03:55 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:55 PM  1000     10680    9.00    1.00    0.00    0.00   10.00     6  visualization_n
+
+09:03:54 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:55 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:55 PM  1000     10676   4228.00      0.00 7984532  833424  21.64  yolo_node
+09:03:55 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:55 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:55 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:55 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:55 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:56 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:56 PM  1000     10676  175.00    4.00    0.00    0.00  179.00    12  yolo_node
+09:03:56 PM  1000     10677   10.00    0.00    0.00    0.00   10.00     5  mediapipe_node
+09:03:56 PM  1000     10678    1.00    1.00    0.00    0.00    2.00     1  object_selectio
+09:03:56 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:56 PM  1000     10680    9.00    1.00    0.00    0.00   10.00     6  visualization_n
+
+09:03:55 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:56 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:56 PM  1000     10676   3191.00      0.00 7980256  829184  21.53  yolo_node
+09:03:56 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:56 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:56 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:56 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:56 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:57 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:57 PM  1000     10676  190.00    4.00    0.00    0.00  194.00    12  yolo_node
+09:03:57 PM  1000     10677   12.00    0.00    0.00    0.00   12.00     2  mediapipe_node
+09:03:57 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     1  object_selectio
+09:03:57 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:57 PM  1000     10680    8.00    2.00    0.00    0.00   10.00     6  visualization_n
+
+09:03:56 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:57 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:57 PM  1000     10676   3111.00      0.00 7984532  833388  21.63  yolo_node
+09:03:57 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:57 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:57 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:57 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:57 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:58 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:03:58 PM  1000     10676  219.00    2.00    0.00    0.00  221.00    12  yolo_node
+09:03:58 PM  1000     10677   13.00    2.00    0.00    0.00   15.00     5  mediapipe_node
+09:03:58 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     1  object_selectio
+09:03:58 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:58 PM  1000     10680    9.00    3.00    0.00    0.00   12.00     6  visualization_n
+
+09:03:57 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:58 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:58 PM  1000     10676   2046.00      0.00 7980256  829380  21.53  yolo_node
+09:03:58 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:58 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:58 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:58 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:58 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:03:59 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:03:59 PM  1000     10676  197.00    1.00    0.00    0.00  198.00    12  yolo_node
+09:03:59 PM  1000     10677   13.00    1.00    0.00    0.00   14.00     5  mediapipe_node
+09:03:59 PM  1000     10678    1.00    1.00    0.00    0.00    2.00     9  object_selectio
+09:03:59 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:03:59 PM  1000     10680   10.00    1.00    0.00    0.00   11.00     4  visualization_n
+
+09:03:58 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:03:59 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:03:59 PM  1000     10676   4304.00      0.00 7980256  829392  21.53  yolo_node
+09:03:59 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:03:59 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:03:59 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:03:59 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:03:59 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:00 PM  1000     10675    0.00    1.00    0.00    0.00    1.00    10  camera_node
+09:04:00 PM  1000     10676  213.00    2.00    0.00    0.00  215.00    12  yolo_node
+09:04:00 PM  1000     10677   18.00    1.00    0.00    0.00   19.00     2  mediapipe_node
+09:04:00 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     9  object_selectio
+09:04:00 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:00 PM  1000     10680    6.00    3.00    0.00    0.00    9.00     4  visualization_n
+
+09:03:59 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:00 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:00 PM  1000     10676   4148.00      0.00 7980256  829384  21.53  yolo_node
+09:04:00 PM  1000     10677      1.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:00 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:00 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:00 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:00 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:01 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:04:01 PM  1000     10676  189.00    1.00    0.00    0.00  190.00    10  yolo_node
+09:04:01 PM  1000     10677   13.00    1.00    0.00    0.00   14.00     5  mediapipe_node
+09:04:01 PM  1000     10678    2.00    0.00    0.00    0.00    2.00     9  object_selectio
+09:04:01 PM  1000     10679    0.00    1.00    0.00    0.00    1.00     6  database_node
+09:04:01 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:00 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:01 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:01 PM  1000     10676   4140.00      0.00 7980256  829456  21.53  yolo_node
+09:04:01 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:01 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:01 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:01 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:01 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:02 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:02 PM  1000     10676  161.00    0.00    0.00    0.00  161.00    10  yolo_node
+09:04:02 PM  1000     10677   15.00    1.00    0.00    0.00   16.00     2  mediapipe_node
+09:04:02 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:02 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:02 PM  1000     10680    9.00    2.00    0.00    0.00   11.00    12  visualization_n
+
+09:04:01 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:02 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:02 PM  1000     10676   3799.00      0.00 7983776  832876  21.62  yolo_node
+09:04:02 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:02 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:02 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:02 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:02 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:03 PM  1000     10675    1.00    1.00    0.00    0.00    2.00     8  camera_node
+09:04:03 PM  1000     10676  216.00    1.00    0.00    0.00  217.00     2  yolo_node
+09:04:03 PM  1000     10677   14.00    0.00    0.00    0.00   14.00     5  mediapipe_node
+09:04:03 PM  1000     10678    2.00    1.00    0.00    0.00    3.00     4  object_selectio
+09:04:03 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:03 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:02 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:03 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:03 PM  1000     10676   3376.00      0.00 7984836  833740  21.64  yolo_node
+09:04:03 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:03 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:03 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:03 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:03 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:04 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:04 PM  1000     10676  167.00    1.00    0.00    0.00  168.00     2  yolo_node
+09:04:04 PM  1000     10677   12.00    1.00    0.00    0.00   13.00     5  mediapipe_node
+09:04:04 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:04 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:04 PM  1000     10680    9.00    2.00    0.00    0.00   11.00    10  visualization_n
+
+09:04:03 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:04 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:04 PM  1000     10676   3188.00      0.00 7980256  829168  21.52  yolo_node
+09:04:04 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:04 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:04 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:04 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:04 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:05 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:05 PM  1000     10676   74.00    1.00    0.00    0.00   75.00     2  yolo_node
+09:04:05 PM  1000     10677    5.00    0.00    0.00    0.00    5.00     5  mediapipe_node
+09:04:05 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:05 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:05 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:04 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:05 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:05 PM  1000     10676    953.00      0.00 7980256  829240  21.53  yolo_node
+09:04:05 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:05 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:05 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:05 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:05 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:06 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:06 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:06 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:06 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:06 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:06 PM  1000     10680    6.00    3.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:05 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:06 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:06 PM  1000     10676      0.00      0.00 7980256  829240  21.53  yolo_node
+09:04:06 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:06 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:06 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:06 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:06 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:07 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:07 PM  1000     10676   24.00    0.00    0.00    0.00   24.00     2  yolo_node
+09:04:07 PM  1000     10677    1.00    0.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:07 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:07 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:07 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:06 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:07 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:07 PM  1000     10676   1037.00      0.00 7980256  829228  21.53  yolo_node
+09:04:07 PM  1000     10677      0.00      0.00 4742120  234108   6.08  mediapipe_node
+09:04:07 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:07 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:07 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:07 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:08 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:08 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:08 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:08 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:08 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:08 PM  1000     10680    8.00    3.00    0.00    0.00   11.00    12  visualization_n
+
+09:04:07 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:08 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:08 PM  1000     10676      0.00      0.00 7980256  829228  21.53  yolo_node
+09:04:08 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:08 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:08 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:08 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:08 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:09 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:09 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:09 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:09 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:09 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:09 PM  1000     10680    5.00    4.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:08 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:09 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:09 PM  1000     10676      0.00      0.00 7980256  829228  21.53  yolo_node
+09:04:09 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:09 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:09 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:09 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:09 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:10 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:10 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:10 PM  1000     10677    1.00    0.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:10 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:10 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:10 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:09 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:10 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:10 PM  1000     10676      0.00      0.00 7980256  829228  21.53  yolo_node
+09:04:10 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:10 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:10 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:10 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:10 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:11 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:11 PM  1000     10676   68.00    0.00    0.00    0.00   68.00     2  yolo_node
+09:04:11 PM  1000     10677    3.00    0.00    0.00    0.00    3.00     5  mediapipe_node
+09:04:11 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:11 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:11 PM  1000     10680    7.00    1.00    0.00    0.00    8.00    12  visualization_n
+
+09:04:10 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:11 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:11 PM  1000     10676   2075.00      0.00 7980256  829212  21.53  yolo_node
+09:04:11 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:11 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:11 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:11 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:11 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:12 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:12 PM  1000     10676   26.00    3.00    0.00    0.00   29.00     2  yolo_node
+09:04:12 PM  1000     10677    4.00    0.00    0.00    0.00    4.00     5  mediapipe_node
+09:04:12 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:12 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:12 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:11 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:12 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:12 PM  1000     10676    953.00      0.00 7980256  829352  21.53  yolo_node
+09:04:12 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:12 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:12 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:12 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:12 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:13 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:13 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:13 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:13 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:13 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:13 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:12 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:13 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:13 PM  1000     10676      0.00      0.00 7980256  829352  21.53  yolo_node
+09:04:13 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:13 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:13 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:13 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:13 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:14 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:14 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:14 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:14 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:14 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:14 PM  1000     10680    5.00    1.00    0.00    0.00    6.00    12  visualization_n
+
+09:04:13 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:14 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:14 PM  1000     10676      0.00      0.00 7980256  829352  21.53  yolo_node
+09:04:14 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:14 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:14 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:14 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:14 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:15 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:15 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:15 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:15 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:15 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:15 PM  1000     10680    5.00    1.00    0.00    0.00    6.00    12  visualization_n
+
+09:04:14 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:15 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:15 PM  1000     10676      0.00      0.00 7980256  829352  21.53  yolo_node
+09:04:15 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:15 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:15 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:15 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:15 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:16 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:16 PM  1000     10676   60.00    1.00    0.00    0.00   61.00     2  yolo_node
+09:04:16 PM  1000     10677    1.00    1.00    0.00    0.00    2.00     5  mediapipe_node
+09:04:16 PM  1000     10678    0.00    1.00    0.00    0.00    1.00     4  object_selectio
+09:04:16 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:16 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:15 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:16 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:16 PM  1000     10676   1037.00      0.00 7980256  829216  21.53  yolo_node
+09:04:16 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:16 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:16 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:16 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:16 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:17 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:17 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:17 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:17 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:17 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:17 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:16 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:17 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:17 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:17 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:17 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:17 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:17 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:17 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:18 PM  1000     10675    1.00    1.00    0.00    0.00    2.00     8  camera_node
+09:04:18 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:18 PM  1000     10677    1.00    0.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:18 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:18 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:18 PM  1000     10680    7.00    3.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:17 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:18 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:18 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:18 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:18 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:18 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:18 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:18 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:19 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:19 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:19 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:19 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:19 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:19 PM  1000     10680    5.00    2.00    0.00    0.00    7.00    10  visualization_n
+
+09:04:18 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:19 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:19 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:19 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:19 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:19 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:19 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:19 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:20 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:20 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:20 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:20 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:20 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:20 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:19 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:20 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:20 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:20 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:20 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:20 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:20 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:20 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:21 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:21 PM  1000     10676    0.00    0.00    0.00    0.00    0.00     2  yolo_node
+09:04:21 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:21 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:21 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:21 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:20 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:21 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:21 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:21 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:21 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:21 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:21 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:21 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:22 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:22 PM  1000     10676    1.00    0.00    0.00    0.00    1.00     2  yolo_node
+09:04:22 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:22 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     4  object_selectio
+09:04:22 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:22 PM  1000     10680    5.00    1.00    0.00    0.00    6.00    10  visualization_n
+
+09:04:21 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:22 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:22 PM  1000     10676      0.00      0.00 7980256  829216  21.53  yolo_node
+09:04:22 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:22 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:22 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:22 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:22 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:23 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:23 PM  1000     10676   57.00    0.00    0.00    0.00   57.00    10  yolo_node
+09:04:23 PM  1000     10677    5.00    1.00    0.00    0.00    6.00     5  mediapipe_node
+09:04:23 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:23 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:23 PM  1000     10680    7.00    1.00    0.00    0.00    8.00    12  visualization_n
+
+09:04:22 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:23 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:23 PM  1000     10676   2228.00      0.00 7984836  833772  21.64  yolo_node
+09:04:23 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:23 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:23 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:23 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:23 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:24 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:24 PM  1000     10676    5.00    0.00    0.00    0.00    5.00    10  yolo_node
+09:04:24 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:24 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     9  object_selectio
+09:04:24 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:24 PM  1000     10680    7.00    1.00    0.00    0.00    8.00    12  visualization_n
+
+09:04:23 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:24 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:24 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:24 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:24 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:24 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:24 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:24 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:25 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:25 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:25 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:25 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:25 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:25 PM  1000     10680    7.00    3.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:24 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:25 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:25 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:25 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:25 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:25 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:25 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:25 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:26 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:26 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:26 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:26 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:26 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:26 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:25 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:26 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:26 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:26 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:26 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:26 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:26 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:26 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:27 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:27 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:27 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:27 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:27 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:27 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:26 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:27 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:27 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:27 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:27 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:27 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:27 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:27 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:28 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:28 PM  1000     10676    0.00    1.00    0.00    0.00    1.00    10  yolo_node
+09:04:28 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:28 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:28 PM  1000     10679    0.00    1.00    0.00    0.00    1.00     6  database_node
+09:04:28 PM  1000     10680    6.00    2.00    0.00    0.00    8.00    10  visualization_n
+
+09:04:27 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:28 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:28 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:28 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:28 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:28 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:28 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:28 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:29 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:29 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:29 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:29 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:29 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:29 PM  1000     10680    6.00    3.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:28 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:29 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:29 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:29 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:29 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:29 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:29 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:29 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:30 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:30 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:30 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:30 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:30 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:30 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:29 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:30 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:30 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:30 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:30 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:30 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:30 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:30 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:31 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:31 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:31 PM  1000     10677    0.00    1.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:31 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:31 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:31 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:30 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:31 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:31 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:31 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:31 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:31 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:31 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:31 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:32 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:32 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:32 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:32 PM  1000     10678    0.00    1.00    0.00    0.00    1.00     9  object_selectio
+09:04:32 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:32 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:31 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:32 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:32 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:32 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:32 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:32 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:32 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:32 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:33 PM  1000     10675    2.00    0.00    0.00    0.00    2.00     8  camera_node
+09:04:33 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:33 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:33 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:33 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:33 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:32 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:33 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:33 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:33 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:33 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:33 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:33 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:33 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:34 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:34 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:34 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:34 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:34 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:34 PM  1000     10680    9.00    1.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:33 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:34 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:34 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:34 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:34 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:34 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:34 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:34 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:35 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:35 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:35 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:35 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:35 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:35 PM  1000     10680    6.00    2.00    0.00    0.00    8.00    10  visualization_n
+
+09:04:34 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:35 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:35 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:35 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:35 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:35 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:35 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:35 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:36 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:36 PM  1000     10676    0.00    1.00    0.00    0.00    1.00    10  yolo_node
+09:04:36 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:36 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:36 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:36 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:35 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:36 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:36 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:36 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:36 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:36 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:36 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:36 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:37 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:37 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:37 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:37 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:37 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:37 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:36 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:37 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:37 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:37 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:37 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:37 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:37 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:37 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:38 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:38 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:38 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:38 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:38 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:38 PM  1000     10680    6.00    3.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:37 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:38 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:38 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:38 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:38 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:38 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:38 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:38 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:39 PM  1000     10675    0.00    1.00    0.00    0.00    1.00     8  camera_node
+09:04:39 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:39 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:39 PM  1000     10678    0.00    1.00    0.00    0.00    1.00     9  object_selectio
+09:04:39 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:39 PM  1000     10680    9.00    1.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:38 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:39 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:39 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:39 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:39 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:39 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:39 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:39 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:40 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:40 PM  1000     10676    1.00    0.00    0.00    0.00    1.00    10  yolo_node
+09:04:40 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:40 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:40 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:40 PM  1000     10680    7.00    3.00    0.00    0.00   10.00    10  visualization_n
+
+09:04:39 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:40 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:40 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:40 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:40 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:40 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:40 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:40 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:41 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:41 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:41 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:41 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:41 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:41 PM  1000     10680    6.00    1.00    0.00    0.00    7.00    10  visualization_n
+
+09:04:40 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:41 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:41 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:41 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:41 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:41 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:41 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:41 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:42 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:42 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:42 PM  1000     10677    0.00    1.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:42 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:42 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:42 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:41 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:42 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:42 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:42 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:42 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:42 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:42 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:42 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:43 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:43 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:43 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:43 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:43 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:43 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    12  visualization_n
+
+09:04:42 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:43 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:43 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:43 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:43 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:43 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:43 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:43 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:44 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:44 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:44 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:44 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:44 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:44 PM  1000     10680    7.00    3.00    0.00    0.00   10.00    12  visualization_n
+
+09:04:43 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:44 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:44 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:44 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:44 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:44 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:44 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:44 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:45 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:45 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:45 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:45 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:45 PM  1000     10679    0.00    0.99    0.00    0.00    0.99     6  database_node
+09:04:45 PM  1000     10680    7.92    1.98    0.00    0.00    9.90    10  visualization_n
+
+09:04:44 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:45 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:45 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:45 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:45 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:45 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:45 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:45 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:46 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:46 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:46 PM  1000     10677    1.00    0.00    0.00    0.00    1.00     5  mediapipe_node
+09:04:46 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:46 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:46 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:45 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:46 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:46 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:46 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:46 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:46 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:46 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:46 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:47 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:47 PM  1000     10676    0.00    0.00    0.00    0.00    0.00    10  yolo_node
+09:04:47 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:47 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:47 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:47 PM  1000     10680    5.00    2.00    0.00    0.00    7.00    10  visualization_n
+
+09:04:46 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:47 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:47 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:47 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:47 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:47 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:47 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:47 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:48 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:48 PM  1000     10676    1.00    0.00    0.00    0.00    1.00    10  yolo_node
+09:04:48 PM  1000     10677    0.00    0.00    0.00    0.00    0.00     5  mediapipe_node
+09:04:48 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:48 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:48 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:47 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:48 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:48 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:48 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:48 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:48 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:48 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:48 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:49 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:49 PM  1000     10676   26.00    0.00    0.00    0.00   26.00    10  yolo_node
+09:04:49 PM  1000     10677    2.00    1.00    0.00    0.00    3.00     5  mediapipe_node
+09:04:49 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     9  object_selectio
+09:04:49 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:49 PM  1000     10680    7.00    4.00    0.00    0.00   11.00    12  visualization_n
+
+09:04:48 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:49 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:49 PM  1000     10676      0.00      0.00 7984836  833772  21.64  yolo_node
+09:04:49 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:49 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:49 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:49 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:49 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:50 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:50 PM  1000     10676   75.00    0.00    0.00    0.00   75.00    12  yolo_node
+09:04:50 PM  1000     10677    7.00    0.00    0.00    0.00    7.00     5  mediapipe_node
+09:04:50 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     9  object_selectio
+09:04:50 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:50 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    10  visualization_n
+
+09:04:49 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:50 PM  1000     10675      2.00      0.00 1303400  178596   4.64  camera_node
+09:04:50 PM  1000     10676   1037.00      0.00 7980256  829312  21.53  yolo_node
+09:04:50 PM  1000     10677      1.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:50 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:50 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:50 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:50 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:51 PM  1000     10675    1.00    1.00    0.00    0.00    2.00     8  camera_node
+09:04:51 PM  1000     10676  130.00    2.00    0.00    0.00  132.00    12  yolo_node
+09:04:51 PM  1000     10677   14.00    0.00    0.00    0.00   14.00     5  mediapipe_node
+09:04:51 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:04:51 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:51 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    15  visualization_n
+
+09:04:50 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:51 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:51 PM  1000     10676   1113.00      0.00 7984836  833408  21.63  yolo_node
+09:04:51 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:51 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:51 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:51 PM  1000     10680      1.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:51 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:52 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:04:52 PM  1000     10676  111.00    0.00    0.00    0.00  111.00    12  yolo_node
+09:04:52 PM  1000     10677    9.00    0.00    0.00    0.00    9.00     2  mediapipe_node
+09:04:52 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     7  object_selectio
+09:04:52 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:52 PM  1000     10680    8.00    2.00    0.00    0.00   10.00    15  visualization_n
+
+09:04:51 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:52 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:52 PM  1000     10676   2150.00      0.00 7980256  829348  21.53  yolo_node
+09:04:52 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:52 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:52 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:52 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:52 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:53 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:53 PM  1000     10676  127.00    2.00    0.00    0.00  129.00    12  yolo_node
+09:04:53 PM  1000     10677    6.00    1.00    0.00    0.00    7.00     5  mediapipe_node
+09:04:53 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     7  object_selectio
+09:04:53 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:53 PM  1000     10680    9.00    2.00    0.00    0.00   11.00     4  visualization_n
+
+09:04:52 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:53 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:53 PM  1000     10676   3188.00      0.00 7980256  829292  21.53  yolo_node
+09:04:53 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:53 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:53 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:53 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:53 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:54 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:54 PM  1000     10676   76.00    1.00    0.00    0.00   77.00    12  yolo_node
+09:04:54 PM  1000     10677    8.00    0.00    0.00    0.00    8.00     5  mediapipe_node
+09:04:54 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     7  object_selectio
+09:04:54 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:54 PM  1000     10680    6.00    3.00    0.00    0.00    9.00    15  visualization_n
+
+09:04:53 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:54 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:54 PM  1000     10676   2046.00      0.00 7980256  829000  21.52  yolo_node
+09:04:54 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:54 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:54 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:54 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:54 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:55 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:55 PM  1000     10676  164.00    0.00    0.00    0.00  164.00    12  yolo_node
+09:04:55 PM  1000     10677   13.00    0.00    0.00    0.00   13.00     5  mediapipe_node
+09:04:55 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:04:55 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:55 PM  1000     10680    9.00    3.00    0.00    0.00   12.00    15  visualization_n
+
+09:04:54 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:55 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:55 PM  1000     10676   3188.00      0.00 7984532  833440  21.64  yolo_node
+09:04:55 PM  1000     10677      1.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:55 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:55 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:55 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:55 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:56 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:56 PM  1000     10676  104.00    0.00    0.00    0.00  104.00    12  yolo_node
+09:04:56 PM  1000     10677   10.00    0.00    0.00    0.00   10.00     5  mediapipe_node
+09:04:56 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:04:56 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:56 PM  1000     10680    6.00    2.00    0.00    0.00    8.00    15  visualization_n
+
+09:04:55 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:56 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:56 PM  1000     10676   3111.00      0.00 7980256  829128  21.52  yolo_node
+09:04:56 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:56 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:56 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:56 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:56 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:57 PM  1000     10675    0.00    1.00    0.00    0.00    1.00     8  camera_node
+09:04:57 PM  1000     10676   54.00    1.00    0.00    0.00   55.00    12  yolo_node
+09:04:57 PM  1000     10677    6.00    0.00    0.00    0.00    6.00     5  mediapipe_node
+09:04:57 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     4  object_selectio
+09:04:57 PM  1000     10679    1.00    0.00    0.00    0.00    1.00     6  database_node
+09:04:57 PM  1000     10680    6.00    3.00    0.00    0.00    9.00     0  visualization_n
+
+09:04:56 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:57 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:57 PM  1000     10676   2074.00      0.00 7980256  829400  21.53  yolo_node
+09:04:57 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:57 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:57 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:57 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:57 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:58 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:58 PM  1000     10676   94.00    1.00    0.00    0.00   95.00    12  yolo_node
+09:04:58 PM  1000     10677    8.00    0.00    0.00    0.00    8.00     5  mediapipe_node
+09:04:58 PM  1000     10678    0.00    1.00    0.00    0.00    1.00    10  object_selectio
+09:04:58 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:58 PM  1000     10680    7.00    2.00    0.00    0.00    9.00     0  visualization_n
+
+09:04:57 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:58 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:58 PM  1000     10676   2074.00      0.00 7980256  828992  21.52  yolo_node
+09:04:58 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:58 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:58 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:58 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:58 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:04:59 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:04:59 PM  1000     10676   82.00    3.00    0.00    0.00   85.00    12  yolo_node
+09:04:59 PM  1000     10677    7.00    0.00    0.00    0.00    7.00     5  mediapipe_node
+09:04:59 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:04:59 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:04:59 PM  1000     10680    8.00    4.00    0.00    1.00   12.00    15  visualization_n
+
+09:04:58 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:04:59 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:04:59 PM  1000     10676   2150.00      0.00 7980256  829384  21.53  yolo_node
+09:04:59 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:04:59 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:04:59 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:04:59 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:04:59 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:00 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:05:00 PM  1000     10676  126.00    1.00    0.00    0.00  127.00    12  yolo_node
+09:05:00 PM  1000     10677   13.00    0.00    0.00    0.00   13.00     5  mediapipe_node
+09:05:00 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:05:00 PM  1000     10679    0.00    0.00    0.00    0.00    0.00     6  database_node
+09:05:00 PM  1000     10680    8.00    1.00    0.00    0.00    9.00    15  visualization_n
+
+09:04:59 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:00 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:00 PM  1000     10676   1077.00      0.00 7984692  833480  21.64  yolo_node
+09:05:00 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:00 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:00 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:00 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:05:00 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:01 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:05:01 PM  1000     10676   55.00    0.00    0.00    0.00   55.00    12  yolo_node
+09:05:01 PM  1000     10677    9.00    1.00    0.00    0.00   10.00     5  mediapipe_node
+09:05:01 PM  1000     10678    0.00    0.00    0.00    0.00    0.00     0  object_selectio
+09:05:01 PM  1000     10679    0.00    1.00    0.00    0.00    1.00    10  database_node
+09:05:01 PM  1000     10680    9.00    1.00    0.00    0.00   10.00    15  visualization_n
+
+09:05:00 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:01 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:01 PM  1000     10676   2023.00      0.00 7984328  833048  21.63  yolo_node
+09:05:01 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:01 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:01 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:01 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:05:01 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:02 PM  1000     10675    0.00    1.00    0.00    0.00    1.00     8  camera_node
+09:05:02 PM  1000     10676   84.00    0.00    0.00    0.00   84.00    12  yolo_node
+09:05:02 PM  1000     10677   10.00    0.00    0.00    0.00   10.00     5  mediapipe_node
+09:05:02 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     0  object_selectio
+09:05:02 PM  1000     10679    0.00    0.00    0.00    0.00    0.00    10  database_node
+09:05:02 PM  1000     10680   10.00    1.00    0.00    0.00   11.00    15  visualization_n
+
+09:05:01 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:02 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:02 PM  1000     10676    101.00      0.00 7984632  833560  21.64  yolo_node
+09:05:02 PM  1000     10677      1.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:02 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:02 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:02 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:05:02 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:03 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:05:03 PM  1000     10676  183.00    2.00    0.00    0.00  185.00    12  yolo_node
+09:05:03 PM  1000     10677   24.00    0.00    0.00    0.00   24.00     5  mediapipe_node
+09:05:03 PM  1000     10678    1.00    0.00    0.00    0.00    1.00     0  object_selectio
+09:05:03 PM  1000     10679    0.00    0.00    0.00    0.00    0.00    10  database_node
+09:05:03 PM  1000     10680   10.00    2.00    0.00    0.00   12.00    15  visualization_n
+
+09:05:02 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:03 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:03 PM  1000     10676   1117.00      0.00 7984852  833612  21.64  yolo_node
+09:05:03 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:03 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:03 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:03 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:05:03 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:04 PM  1000     10675    0.00    0.00    0.00    0.00    0.00     8  camera_node
+09:05:04 PM  1000     10676   98.00    0.00    0.00    0.00   98.00    12  yolo_node
+09:05:04 PM  1000     10677   10.00    0.00    0.00    0.00   10.00     5  mediapipe_node
+09:05:04 PM  1000     10678    1.00    0.00    0.00    0.00    1.00    10  object_selectio
+09:05:04 PM  1000     10679    0.00    0.00    0.00    0.00    0.00    10  database_node
+09:05:04 PM  1000     10680    7.00    2.00    0.00    0.00    9.00    15  visualization_n
+
+09:05:03 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:04 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:04 PM  1000     10676   1037.00      0.00 7980256  829056  21.52  yolo_node
+09:05:04 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:04 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:04 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:04 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+09:05:04 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+09:05:05 PM  1000     10675    1.00    0.00    0.00    0.00    1.00     8  camera_node
+09:05:05 PM  1000     10676  198.00    4.00    0.00    0.00  202.00    12  yolo_node
+09:05:05 PM  1000     10677   28.00    1.00    0.00    0.00   29.00     5  mediapipe_node
+09:05:05 PM  1000     10678    0.00    0.00    0.00    0.00    0.00    10  object_selectio
+09:05:05 PM  1000     10679    0.00    0.00    0.00    0.00    0.00    10  database_node
+09:05:05 PM  1000     10680   11.00    2.00    0.00    0.00   13.00    15  visualization_n
+
+09:05:04 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+09:05:05 PM  1000     10675      0.00      0.00 1303400  178596   4.64  camera_node
+09:05:05 PM  1000     10676   3111.00      0.00 7980256  829056  21.52  yolo_node
+09:05:05 PM  1000     10677      0.00      0.00 4741988  234108   6.08  mediapipe_node
+09:05:05 PM  1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+09:05:05 PM  1000     10679      0.00      0.00  879108   71740   1.86  database_node
+09:05:05 PM  1000     10680      0.00      0.00 1647792  245460   6.37  visualization_n
+
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:     1000     10675    0.74    0.08    0.00    0.00    0.82     -  camera_node
+Average:     1000     10676  109.84    1.10    0.00    0.00  110.94     -  yolo_node
+Average:     1000     10677   10.60    0.38    0.00    0.00   10.98     -  mediapipe_node
+Average:     1000     10678    0.77    0.12    0.00    0.00    0.89     -  object_selectio
+Average:     1000     10679    0.09    0.07    0.00    0.00    0.17     -  database_node
+Average:     1000     10680    8.08    1.67    0.00    0.02    9.76     -  visualization_n
+
+Average:      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+Average:     1000     10675      0.02      0.00 1303400  178596   4.64  camera_node
+Average:     1000     10676   2293.43      0.00 7982107  831017  21.57  yolo_node
+Average:     1000     10677      0.08      0.00 4742056  234108   6.08  mediapipe_node
+Average:     1000     10678      0.00      0.00  877464   70596   1.83  object_selectio
+Average:     1000     10679      0.01      0.00  879108   71740   1.86  database_node
+Average:     1000     10680      0.01      0.00 1647792  245460   6.37  visualization_n

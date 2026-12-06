@@ -4,7 +4,7 @@ import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import CompressedImage
 
 
 class CameraNode(Node):
@@ -13,7 +13,7 @@ class CameraNode(Node):
         super().__init__('camera_node')
 
         self.publisher = self.create_publisher(
-            Image,
+            CompressedImage,
             '/camera/image',
             qos_profile_sensor_data
         )
@@ -43,7 +43,7 @@ class CameraNode(Node):
         )
 
         self.get_logger().info(
-            'Camera Node 실행: 320x240 / MJPG / 10 FPS'
+            'Camera Node 실행: 320x240 / MJPG / 10 FPS / CompressedImage'
         )
 
     def publish_frame(self):
@@ -56,21 +56,26 @@ class CameraNode(Node):
             )
             return
 
-        height, width, _ = frame.shape
+        # BGR 프레임을 JPEG 형식으로 압축
+        success, encoded_image = cv2.imencode(
+            '.jpg',
+            frame,
+            [cv2.IMWRITE_JPEG_QUALITY, 80]
+        )
 
-        msg = Image()
+        if not success:
+            self.get_logger().warning(
+                '이미지 JPEG 압축 실패'
+            )
+            return
+
+        msg = CompressedImage()
 
         msg.header.stamp = self.get_clock().now().to_msg()
         msg.header.frame_id = 'camera'
 
-        msg.height = height
-        msg.width = width
-
-        msg.encoding = 'bgr8'
-        msg.is_bigendian = 0
-        msg.step = width * 3
-
-        msg.data = frame.tobytes()
+        msg.format = 'jpeg'
+        msg.data = encoded_image.tobytes()
 
         self.publisher.publish(msg)
 
@@ -96,7 +101,9 @@ def main(args=None):
 
     finally:
         node.destroy_node()
-        rclpy.shutdown()
+
+        if rclpy.ok():
+            rclpy.shutdown()
 
 
 if __name__ == '__main__':

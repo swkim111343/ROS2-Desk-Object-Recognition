@@ -8,7 +8,7 @@ import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import CompressedImage
 
 from desk_object_recognition_msgs.msg import (
     ObjectDetection,
@@ -29,7 +29,7 @@ class YoloNode(Node):
         self.model = YOLO(str(model_path))
 
         self.subscription = self.create_subscription(
-            Image,
+            CompressedImage,
             '/camera/image',
             self.image_callback,
             qos_profile_sensor_data
@@ -47,16 +47,20 @@ class YoloNode(Node):
 
     def image_callback(self, msg):
 
-        frame = np.frombuffer(
-            msg.data,
-            dtype=np.uint8
-        ).reshape(
-            msg.height,
-            msg.width,
-            3
+        # JPEG 압축 데이터를 OpenCV 이미지로 디코딩
+        frame = cv2.imdecode(
+            np.frombuffer(
+                msg.data,
+                dtype=np.uint8
+            ),
+            cv2.IMREAD_COLOR
         )
 
-        frame = frame.copy()
+        if frame is None:
+            self.get_logger().warning(
+                'JPEG 이미지 디코딩 실패'
+            )
+            return
 
         results = self.model.predict(
             frame,

@@ -9,7 +9,7 @@ import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import CompressedImage
 from ament_index_python.packages import get_package_share_directory
 from desk_object_recognition_msgs.msg import (
     HandLandmark,
@@ -47,7 +47,7 @@ class MediaPipeNode(Node):
         self.last_timestamp = 0
 
         self.subscription = self.create_subscription(
-            Image,
+            CompressedImage,
             '/camera/image',
             self.image_callback,
             qos_profile_sensor_data
@@ -65,14 +65,20 @@ class MediaPipeNode(Node):
 
     def image_callback(self, msg):
 
-        frame = np.frombuffer(
-            msg.data,
-            dtype=np.uint8
-        ).reshape(
-            msg.height,
-            msg.width,
-            3
-        ).copy()
+        # JPEG 압축 데이터를 OpenCV 이미지로 디코딩
+        frame = cv2.imdecode(
+            np.frombuffer(
+                msg.data,
+                dtype=np.uint8
+            ),
+            cv2.IMREAD_COLOR
+        )
+
+        if frame is None:
+            self.get_logger().warning(
+                'JPEG 이미지 디코딩 실패'
+            )
+            return
 
         rgb_frame = cv2.cvtColor(
             frame,
@@ -126,7 +132,6 @@ class MediaPipeNode(Node):
 
                     hand.landmarks_y[i] = float(landmark.y)
 
-                    hand.landmarks_z[i] = float(landmark.z)
 
                 output.hands.append(hand)
 
