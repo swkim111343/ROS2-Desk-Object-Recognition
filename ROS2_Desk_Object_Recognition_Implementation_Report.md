@@ -9,6 +9,14 @@
 
 카메라로 책상 위 물체를 인식하고, 사용자가 검지 손가락으로 특정 물체를 가리키면 해당 객체를 선택하는 시스템을 구현한다. 이후 ROS 2 노드와 DDS Topic으로 기능을 분리하고 선택된 객체 정보를 SQLite에 저장하는 것을 목표로 한다.
 
+| 노드 | 역할 | 주요 기능 |
+|---|---|---|
+| ① Camera Node | 영상 획득 | USB 카메라 영상 수집 및 발행 |
+| ② YOLO Node | 객체 인식 | 영상 구독, 객체 검출 및 Bounding Box 발행 |
+| ③ MediaPipe Node | 손 추적 | 영상 구독, 손 랜드마크 및 검지 끝 좌표 발행 |
+| ④ Object Selection Node | 객체 선택 | YOLO 검출 결과와 검지 좌표를 결합하여 객체 선택 |
+| ⑤ Database Node | 데이터 저장 | 선택된 객체 정보를 SQLite에 저장 |
+
 현재는 ROS 2 노드 분리 전 단계로, OpenCV, YOLOv8n, MediaPipe를 하나의 Python 통합 프로그램에서 실행해 핵심 비전 기능을 구현하고 테스트했다.
 
 ## 2. 개발 환경 및 기술
@@ -44,15 +52,27 @@ OpenCV와 V4L2를 이용해 WSL2에서 USB 카메라 영상을 획득한다. MJP
 
 ### 3.2 YOLOv8n 객체 검출
 YOLOv8n 사전 학습 모델로 객체를 검출하고 클래스 이름, confidence, Bounding Box `(x1, y1, x2, y2)`를 추출한다. `person` 클래스는 제외한다.
+<img width="915" height="750" alt="스크린샷 2026-11-30 101741" src="https://github.com/user-attachments/assets/8cae397f-0cc8-46cc-9fd6-9e7a54d4d5ab" />
 
 ### 3.3 MediaPipe 손 추적
 MediaPipe Tasks HandLandmarker로 손의 21개 랜드마크를 검출한다. 검지 끝 Landmark 8의 정규화 좌표를 영상 픽셀 좌표로 변환한다.
+<img width="942" height="737" alt="스크린샷 2026-11-30 102303" src="https://github.com/user-attachments/assets/4a599d9b-a54a-42b4-aab3-6ef213bcbbb9" />
 
 ### 3.4 검지 기반 객체 선택
 검지 끝 좌표가 객체 Bounding Box 내부에 들어오면 선택 후보로 판단한다. 동일 객체를 1초 이상 연속해서 가리키면 선택을 확정한다.
 
 ### 3.5 Bounding Box 임시 유지
 손이 물체를 가려 YOLO 검출이 일시적으로 끊기는 상황에 대응하기 위해 마지막 검출 Bounding Box를 최대 2초 유지한다. 실제 검출이 재개되면 새 좌표로 갱신하며, 마지막 실제 검출 시각을 기준으로 유지 시간을 계산한다.
+
+
+
+
+
+
+https://github.com/user-attachments/assets/3a203c2d-35cd-4d51-8afc-41385ed1ce05
+
+
+
 
 ## 4. 테스트 및 측정 결과
 
@@ -77,7 +97,7 @@ MediaPipe Tasks HandLandmarker로 손의 21개 랜드마크를 검출한다. 검
 
 ### 문제 2. 카메라 영상 형식 및 해상도
 - **문제:** 영상 형식과 해상도에 따라 획득 안정성과 처리 속도가 달라졌다.
-- **대응:** MJPG 형식을 적용하고 해상도를 320×240으로 제한했다. 카메라 FPS는 약 10 FPS로 설정했다.
+- **대응:** MJPG 형식(USB 전송 대역폭을 절약하기위해)을 적용하고 해상도를 320×240으로 제한했다. 카메라 FPS는 약 10 FPS로 설정했다.
 
 ### 문제 3. YOLO와 MediaPipe 동시 실행 부담
 - **문제:** 두 모델을 함께 실행하면 CPU 처리 부담과 프레임 처리 지연이 발생할 수 있다.
